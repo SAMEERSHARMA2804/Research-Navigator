@@ -1,0 +1,65 @@
+{
+  "papers": [
+    {
+      "external_id": "2005.11401",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "authors": "Patrick Lewis, Ethan Perez, Aleksandra Piktus, et al.",
+      "abstract": "Large pre-trained language models store factual knowledge in their parameters and achieve state-of-the-art results, but their ability to access and precisely manipulate knowledge is limited. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG), models which combine pre-trained parametric and non-parametric memory for language generation. We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever.",
+      "published": "2020-05-22",
+      "url": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "external_id": "2004.04906",
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "authors": "Vladimir Karpukhin, Barlas Oguz, Sewon Min, et al.",
+      "abstract": "Open-domain question answering relies on efficient passage retrieval to select candidate contexts, where traditional sparse vector space models, such as TF-IDF or BM25, are the de facto method. We show that retrieval can be practically implemented using dense representations alone, where embeddings are learned from a small number of questions and passages by a simple dual-encoder framework.",
+      "published": "2020-04-10",
+      "url": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+      "external_id": "1706.03762",
+      "title": "Attention Is All You Need",
+      "authors": "Ashish Vaswani, Noam Shazeer, Niki Parmar, et al.",
+      "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+      "published": "2017-06-12",
+      "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "external_id": "1810.04805",
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "authors": "Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova",
+      "abstract": "We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers.",
+      "published": "2018-10-11",
+      "url": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+      "external_id": "2212.10496",
+      "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+      "authors": "Luyu Gao, Xueguang Ma, Jimmy Lin, Jamie Callan",
+      "abstract": "While dense retrieval has been shown effective and efficient across tasks and languages, it remains difficult to create effective fully zero-shot dense retrieval systems when no relevance label is available. We propose HyDE, generating a hypothetical document for an incoming query and using it for retrieval.",
+      "published": "2022-12-20",
+      "url": "https://arxiv.org/abs/2212.10496"
+    },
+    {
+      "external_id": "2312.10997",
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "authors": "Yunfan Gao, Yun Xiong, Xinyu Gao, et al.",
+      "abstract": "Large Language Models showcase impressive capabilities but encounter challenges like hallucination and outdated knowledge. Retrieval-Augmented Generation (RAG) addresses these by leveraging external knowledge bases, offering a promising solution. This survey reviews RAG paradigms, including naive, advanced, and modular RAG.",
+      "published": "2023-12-18",
+      "url": "https://arxiv.org/abs/2312.10997"
+    }
+  ],
+  "citations": [
+    ["2005.11401", "1706.03762"],
+    ["2005.11401", "1810.04805"],
+    ["2005.11401", "2004.04906"],
+    ["2004.04906", "1706.03762"],
+    ["2004.04906", "1810.04805"],
+    ["2212.10496", "2005.11401"],
+    ["2212.10496", "2004.04906"],
+    ["2312.10997", "2005.11401"],
+    ["2312.10997", "2004.04906"],
+    ["2312.10997", "2212.10496"],
+    ["2312.10997", "1706.03762"]
+  ]
+}
