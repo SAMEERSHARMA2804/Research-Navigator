@@ -1,19 +1,26 @@
-import streamlit as st
+"""Lightweight deterministic text embeddings for deployment.
 
-from core.config import EMBEDDING_MODEL
+HashingVectorizer maps every document and query into the same fixed-size feature
+space without downloading a neural model or requiring a fitted vocabulary.
+Vectors are L2-normalized, so the vector store's dot product is cosine similarity.
+"""
 
+import numpy as np
+from sklearn.feature_extraction.text import HashingVectorizer
 
-@st.cache_resource(show_spinner="Loading embedding model...")
-def _load_model():
-    from sentence_transformers import SentenceTransformer
-
-    return SentenceTransformer(EMBEDDING_MODEL)
+_VECTOR_MODEL = HashingVectorizer(
+    n_features=4096,
+    alternate_sign=False,
+    norm="l2",
+    ngram_range=(1, 2),
+    stop_words="english",
+)
 
 
 def embed(texts: list[str]) -> list[list[float]]:
-    model = _load_model()
-    vectors = model.encode(texts, normalize_embeddings=True, show_progress_bar=False)
-    return [v.tolist() for v in vectors]
+    cleaned = [str(value or "") for value in texts]
+    matrix = _VECTOR_MODEL.transform(cleaned)
+    return [row.toarray().ravel().astype(np.float32).tolist() for row in matrix]
 
 
 def embed_one(text: str) -> list[float]:
