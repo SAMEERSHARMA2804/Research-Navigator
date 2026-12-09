@@ -31,7 +31,7 @@ if "messages" not in st.session_state:
 
 
 def seed_demo_data():
-    data_path = BASE_DIR / "data" / "sample_papers.json"
+    data_path = BASE_DIR / "data" / "sample_paper.json"
     payload = json.loads(Path(data_path).read_text())
     with get_conn() as conn:
         for p in payload["papers"]:
