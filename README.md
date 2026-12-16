@@ -102,3 +102,9 @@ Before this project, I viewed RAG as simply combining retrieval with an LLM. Bui
 ---
 
 *Built as a personal project exploring production-minded RAG system design.*
+
+## Quality checks
+
+[![Python CI](https://github.com/SAMEERSHARMA2804/Research-Navigator/actions/workflows/ci.yml/badge.svg)](https://github.com/SAMEERSHARMA2804/Research-Navigator/actions/workflows/ci.yml)
+
+Run the lightweight unit tests with `pip install pytest` followed by `pytest -q`. The GitHub Actions workflow installs the project dependencies, compiles the Python sources, and runs the test suite.
