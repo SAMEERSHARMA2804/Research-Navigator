@@ -1,4 +1,8 @@
+import sys
+from pathlib import Path
 import sqlite3
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from core.citation_graph import rerank_with_citation_graph
 from core.embeddings import embed, embed_one
